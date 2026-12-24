@@ -1,0 +1,818 @@
+[
+  {
+    "name": "valid_standard_5pct",
+    "expected_valid": true,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-01",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "100123456700003",
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "2",
+          "unit_price": "500",
+          "unit_of_measure": "HUR",
+          "tax_category": "S",
+          "vat_rate_percent": "5",
+          "line_vat_aed": "50",
+          "line_total_aed": "1050"
+        }
+      ],
+      "total_excl_vat": "1000",
+      "total_vat": "50",
+      "total_incl_vat": "1050"
+    }
+  },
+  {
+    "name": "valid_single_unit",
+    "expected_valid": true,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-02",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "100123456700003",
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "1",
+          "unit_price": "200",
+          "unit_of_measure": "HUR",
+          "tax_category": "S",
+          "vat_rate_percent": "5",
+          "line_vat_aed": "10",
+          "line_total_aed": "210"
+        }
+      ],
+      "total_excl_vat": "200",
+      "total_vat": "10",
+      "total_incl_vat": "210"
+    }
+  },
+  {
+    "name": "valid_two_lines",
+    "expected_valid": true,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-03",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "100123456700003",
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "2",
+          "unit_price": "500",
+          "unit_of_measure": "HUR",
+          "tax_category": "S",
+          "vat_rate_percent": "5",
+          "line_vat_aed": "50",
+          "line_total_aed": "1050"
+        },
+        {
+          "description": "Support",
+          "quantity": "1",
+          "unit_price": "100",
+          "unit_of_measure": "HUR",
+          "tax_category": "S",
+          "vat_rate_percent": "5",
+          "line_vat_aed": "5",
+          "line_total_aed": "105"
+        }
+      ],
+      "total_excl_vat": "1100",
+      "total_vat": "55",
+      "total_incl_vat": "1155"
+    }
+  },
+  {
+    "name": "valid_zero_rated_export",
+    "expected_valid": true,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-04",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "100123456700003",
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "2",
+          "unit_price": "500",
+          "unit_of_measure": "HUR",
+          "tax_category": "Z",
+          "vat_rate_percent": "0",
+          "line_vat_aed": "0",
+          "line_total_aed": "1000"
+        }
+      ],
+      "total_excl_vat": "1000",
+      "total_vat": "0",
+      "total_incl_vat": "1000",
+      "transaction_flags": {
+        "exports": 1
+      }
+    }
+  },
+  {
+    "name": "valid_exempt",
+    "expected_valid": true,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-05",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "100123456700003",
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "2",
+          "unit_price": "500",
+          "unit_of_measure": "HUR",
+          "tax_category": "E",
+          "vat_rate_percent": "0",
+          "line_vat_aed": "0",
+          "line_total_aed": "1000"
+        }
+      ],
+      "total_excl_vat": "1000",
+      "total_vat": "0",
+      "total_incl_vat": "1000"
+    }
+  },
+  {
+    "name": "valid_commercial_no_trn",
+    "expected_valid": true,
+    "invoice": {
+      "invoice_type": "commercial",
+      "invoice_number": "SAMPLE-06",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": null,
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": null,
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "2",
+          "unit_price": "500",
+          "unit_of_measure": "HUR",
+          "tax_category": null,
+          "vat_rate_percent": "5",
+          "line_vat_aed": "50",
+          "line_total_aed": "1050"
+        }
+      ],
+      "total_excl_vat": "1000",
+      "total_vat": "50",
+      "total_incl_vat": "1050"
+    }
+  },
+  {
+    "name": "valid_usd_with_aed_totals",
+    "expected_valid": true,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-07",
+      "issue_date": "2026-12-22",
+      "currency": "USD",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "100123456700003",
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "2",
+          "unit_price": "500",
+          "unit_of_measure": "HUR",
+          "tax_category": "S",
+          "vat_rate_percent": "5",
+          "line_vat_aed": "50",
+          "line_total_aed": "1050"
+        }
+      ],
+      "total_excl_vat": "1000",
+      "total_vat": "50",
+      "total_incl_vat": "1050"
+    }
+  },
+  {
+    "name": "valid_abu_dhabi_seller",
+    "expected_valid": true,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-08",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "100123456700003",
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "ADDED",
+        "emirate": "Abu Dhabi",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "2",
+          "unit_price": "500",
+          "unit_of_measure": "HUR",
+          "tax_category": "S",
+          "vat_rate_percent": "5",
+          "line_vat_aed": "50",
+          "line_total_aed": "1050"
+        }
+      ],
+      "total_excl_vat": "1000",
+      "total_vat": "50",
+      "total_incl_vat": "1050"
+    }
+  },
+  {
+    "name": "valid_large_amount",
+    "expected_valid": true,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-09",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "100123456700003",
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "100",
+          "unit_price": "1000",
+          "unit_of_measure": "HUR",
+          "tax_category": "S",
+          "vat_rate_percent": "5",
+          "line_vat_aed": "5000",
+          "line_total_aed": "105000"
+        }
+      ],
+      "total_excl_vat": "100000",
+      "total_vat": "5000",
+      "total_incl_vat": "105000"
+    }
+  },
+  {
+    "name": "valid_decimal_price",
+    "expected_valid": true,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-10",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "100123456700003",
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "3",
+          "unit_price": "33.33",
+          "unit_of_measure": "HUR",
+          "tax_category": "S",
+          "vat_rate_percent": "5",
+          "line_vat_aed": "5",
+          "line_total_aed": "104.99"
+        }
+      ],
+      "total_excl_vat": "99.99",
+      "total_vat": "5",
+      "total_incl_vat": "104.99"
+    }
+  },
+  {
+    "name": "valid_goods_ea",
+    "expected_valid": true,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-11",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "100123456700003",
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Sample goods",
+          "quantity": "2",
+          "unit_price": "500",
+          "unit_of_measure": "EA",
+          "tax_category": "S",
+          "vat_rate_percent": "5",
+          "line_vat_aed": "50",
+          "line_total_aed": "1050"
+        }
+      ],
+      "total_excl_vat": "1000",
+      "total_vat": "50",
+      "total_incl_vat": "1050"
+    }
+  },
+  {
+    "name": "valid_free_zone_flag",
+    "expected_valid": true,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-12",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "100123456700003",
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "2",
+          "unit_price": "500",
+          "unit_of_measure": "HUR",
+          "tax_category": "S",
+          "vat_rate_percent": "5",
+          "line_vat_aed": "50",
+          "line_total_aed": "1050"
+        }
+      ],
+      "total_excl_vat": "1000",
+      "total_vat": "50",
+      "total_incl_vat": "1050",
+      "transaction_flags": {
+        "free_zone": 1
+      }
+    }
+  },
+  {
+    "name": "invalid_missing_buyer_trn",
+    "expected_valid": false,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-13",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "100123456700003",
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": null,
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "2",
+          "unit_price": "500",
+          "unit_of_measure": "HUR",
+          "tax_category": "S",
+          "vat_rate_percent": "5",
+          "line_vat_aed": "50",
+          "line_total_aed": "1050"
+        }
+      ],
+      "total_excl_vat": "1000",
+      "total_vat": "50",
+      "total_incl_vat": "1050"
+    }
+  },
+  {
+    "name": "invalid_missing_seller_trn",
+    "expected_valid": false,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-14",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": null,
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "2",
+          "unit_price": "500",
+          "unit_of_measure": "HUR",
+          "tax_category": "S",
+          "vat_rate_percent": "5",
+          "line_vat_aed": "50",
+          "line_total_aed": "1050"
+        }
+      ],
+      "total_excl_vat": "1000",
+      "total_vat": "50",
+      "total_incl_vat": "1050"
+    }
+  },
+  {
+    "name": "invalid_bad_trn_format",
+    "expected_valid": false,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-15",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "12345",
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "2",
+          "unit_price": "500",
+          "unit_of_measure": "HUR",
+          "tax_category": "S",
+          "vat_rate_percent": "5",
+          "line_vat_aed": "50",
+          "line_total_aed": "1050"
+        }
+      ],
+      "total_excl_vat": "1000",
+      "total_vat": "50",
+      "total_incl_vat": "1050"
+    }
+  },
+  {
+    "name": "invalid_totals_mismatch",
+    "expected_valid": false,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-16",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "100123456700003",
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "2",
+          "unit_price": "500",
+          "unit_of_measure": "HUR",
+          "tax_category": "S",
+          "vat_rate_percent": "5",
+          "line_vat_aed": "50",
+          "line_total_aed": "1050"
+        }
+      ],
+      "total_excl_vat": "1000",
+      "total_vat": "50",
+      "total_incl_vat": "9999"
+    }
+  },
+  {
+    "name": "invalid_missing_licence",
+    "expected_valid": false,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-17",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "100123456700003",
+        "trade_licence_number": null,
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "2",
+          "unit_price": "500",
+          "unit_of_measure": "HUR",
+          "tax_category": "S",
+          "vat_rate_percent": "5",
+          "line_vat_aed": "50",
+          "line_total_aed": "1050"
+        }
+      ],
+      "total_excl_vat": "1000",
+      "total_vat": "50",
+      "total_incl_vat": "1050"
+    }
+  },
+  {
+    "name": "invalid_wrong_electronic_address",
+    "expected_valid": false,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-18",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "100123456700003",
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02359999999999"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "2",
+          "unit_price": "500",
+          "unit_of_measure": "HUR",
+          "tax_category": "S",
+          "vat_rate_percent": "5",
+          "line_vat_aed": "50",
+          "line_total_aed": "1050"
+        }
+      ],
+      "total_excl_vat": "1000",
+      "total_vat": "50",
+      "total_incl_vat": "1050"
+    }
+  },
+  {
+    "name": "invalid_missing_tax_category",
+    "expected_valid": false,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-19",
+      "issue_date": "2026-12-22",
+      "currency": "AED",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "100123456700003",
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "2",
+          "unit_price": "500",
+          "unit_of_measure": "HUR",
+          "tax_category": null,
+          "vat_rate_percent": "5",
+          "line_vat_aed": "50",
+          "line_total_aed": "1050"
+        }
+      ],
+      "total_excl_vat": "1000",
+      "total_vat": "50",
+      "total_incl_vat": "1050"
+    }
+  },
+  {
+    "name": "invalid_usd_without_aed_totals",
+    "expected_valid": false,
+    "invoice": {
+      "invoice_type": "tax",
+      "invoice_number": "SAMPLE-20",
+      "issue_date": "2026-12-22",
+      "currency": "USD",
+      "seller": {
+        "name": "Sample Trading LLC",
+        "trn": "100123456700003",
+        "trade_licence_number": "123456",
+        "licence_type": "Commercial",
+        "licence_issuing_authority": "Dubai DED",
+        "emirate": "Dubai",
+        "electronic_address": "02351001234567"
+      },
+      "buyer": {
+        "name": "Sample Buyer LLC",
+        "trn": "100987654300003",
+        "emirate": "Dubai",
+        "electronic_address": "02351009876543"
+      },
+      "lines": [
+        {
+          "description": "Consulting",
+          "quantity": "2",
+          "unit_price": "500",
+          "unit_of_measure": "HUR",
+          "tax_category": "S",
+          "vat_rate_percent": "5",
+          "line_vat_aed": null,
+          "line_total_aed": null
+        }
+      ],
+      "total_excl_vat": "1000",
+      "total_vat": "50",
+      "total_incl_vat": "1050"
+    }
+  }
+]
