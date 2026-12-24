@@ -1,0 +1,3 @@
+invoice_number,issue_date,currency,seller_name,seller_trn,seller_trade_licence_number,seller_licence_type,seller_licence_issuing_authority,seller_emirate,seller_electronic_address,buyer_name,buyer_trn,buyer_emirate,buyer_electronic_address,description,quantity,unit_price,unit_of_measure,tax_category,vat_rate_percent,line_vat_aed,line_total_aed,total_excl_vat,total_vat,total_incl_vat
+CSV-001,2026-12-22,AED,Sample Trading LLC,100123456700003,123456,Commercial,Dubai DED,Dubai,02351001234567,Sample Buyer LLC,100987654300003,Dubai,02351009876543,Consulting,2,500,HUR,S,5,50,1050,1000,50,1050
+CSV-002,2026-12-22,AED,Sample Trading LLC,100123456700003,123456,Commercial,Dubai DED,Dubai,02351001234567,Sample Buyer LLC,,Dubai,02351009876543,Consulting,1,100,HUR,S,5,5,105,100,5,105
