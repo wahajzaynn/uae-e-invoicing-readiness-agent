@@ -1,0 +1,4 @@
+{
+  "name": "UAE E-Invoicing Readiness Agent",
+  "description": "Validates UAE SME invoices against core MoF mandatory fields, generates PINT AE (UBL 2.1) XML, holds valid invoices for human approval, and routes failures to a human queue with named errors. Readiness layer only; not an ASP."
+}
